@@ -43,10 +43,13 @@ Welcome to the official wiki for **N4V Moderator System**, a comprehensive Disco
   ```
 
 ### ✨ Features
-- **Moderation:** Advanced moderation tools (kick, ban, mute).
-- **XP System:** Message and voice activity tracking.
-- **Web Dashboard:** Manage your bot settings via a browser.
-- **Logging:** Detailed logs for server activities.
+- **Moderation:** Professional tools including `ban`, `kick`, `mute`, `warn`, `timeout`, and `forceban`.
+- **XP & Level System:** Reward active users with a custom leveling system, XP rewards, and leaderboards.
+- **Server Protection:** Anti-link (reklam), Anti-curse (küfür), CapsLock protection, and account security.
+- **Registration System:** Custom registration flows to welcome new members.
+- **Utilities:** `avatar`, `banner`, `server info`, `user info`, `poll`, and `giveaway` systems.
+- **Web Dashboard:** Full control over your bot through a modern, responsive web interface.
+- **Logs:** Detailed `mod-log` and `giriş-çıkış` (join-leave) tracking for transparency.
 
 ---
 
@@ -83,10 +86,13 @@ Welcome to the official wiki for **N4V Moderator System**, a comprehensive Disco
   ```
 
 ### ✨ Özellikler
-- **Moderasyon:** Gelişmiş moderasyon araçları (kick, ban, mute).
-- **XP Sistemi:** Mesaj ve sesli kanal aktivite takibi.
-- **Web Paneli:** Bot ayarlarınızı tarayıcı üzerinden yönetin.
-- **Loglama:** Sunucu aktiviteleri için detaylı kayıtlar.
+- **Moderasyon:** `ban`, `kick`, `mute`, `warn`, `timeout` ve `forceban` gibi profesyonel araçlar.
+- **XP & Seviye Sistemi:** Aktif kullanıcıları özel seviye sistemi, XP ödülleri ve sıralama listeleri ile ödüllendirin.
+- **Sunucu Koruması:** Reklam engelleme, küfür engelleme, CapsLock koruması ve hesap güvenliği.
+- **Kayıt Sistemi:** Yeni üyeler için özelleştirilebilir kayıt sistemi.
+- **Araçlar:** `avatar`, `banner`, `sunucu bilgi`, `kullanıcı bilgi`, `anket` ve `çekiliş` sistemleri.
+- **Web Paneli:** Modern ve duyarlı bir web arayüzü üzerinden botunuzun tam kontrolünü sağlayın.
+- **Loglar:** Şeffaflık için detaylı `mod-log` ve `giriş-çıkış` takibi.
 
 ---
 *Created by N4V Team*
