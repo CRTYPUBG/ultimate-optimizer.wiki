@@ -1,4 +1,3 @@
-# 📚 Project Wiki (N4V Moderator System)
 
 Welcome to the official wiki for **N4V Moderator System**, a comprehensive Discord bot solution with a web dashboard.
 
